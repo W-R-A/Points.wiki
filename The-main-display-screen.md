@@ -1,0 +1,1 @@
+This shows how many points each colour has, in a graphical way. The exact number of points each colour has is shown at the top of the colour's column. The number of points each colour has can be adjusted with the controls at the bottom of each column. 
